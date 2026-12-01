@@ -1,0 +1,8 @@
+.parameter set :a 7
+select :a + 1;
+.mode csv
+.header on
+select 1 as one, 'a,b' as two;
+.tables
+.schema
+.show

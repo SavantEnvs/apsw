@@ -1,0 +1,7 @@
+create table t(a,b);
+insert into t values(1,'x'),(2,x'00ff'),(3,null);
+.mode table
+select * from t;
+.mode json
+select * from t;
+.dump

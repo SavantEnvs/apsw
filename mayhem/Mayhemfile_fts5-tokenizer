@@ -1,0 +1,9 @@
+project: savantenvs/apsw
+target: fts5-tokenizer
+cmds:
+  - cmd: /mayhem/fuzz-fts5-tokenizer
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fts5-tokenizer/testsuite

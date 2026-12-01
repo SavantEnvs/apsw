@@ -1,0 +1,6 @@
+.mode qbox
+select printf("%s", 3.5), unhex('41'), json_object('k', 1);
+.width 3 4
+.mode column
+select 12345, 'a long string value';
+.help mode

@@ -1,0 +1,8 @@
+create virtual table f using fts5(body);
+insert into f values('hello world');
+.ftsq f hello
+.find hello
+.mode box
+select * from f;
+.dbinfo
+.pages
